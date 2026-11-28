@@ -24,7 +24,7 @@ dependencies = [
   "dbt-duckdb==1.11.0",
   "duckdb==1.5.6",
   "networkx>=3.5,<4",
-  "pdfplumber==0.11.10",
+  "pdfplumber==0.11.11",
   "pyarrow>=21",
   # SqlCatalog (SQLite) is the local stand-in for the Glue Data Catalog.
   "pyiceberg[sql-sqlite,pyarrow]==0.12.0",
@@ -45,10 +45,10 @@ dev = [
   "pre-commit>=4,<5",
   "pytest>=9,<10",
   "pytest-cov>=7,<8",
-  "ruff>=0.16,<0.17",
+  "ruff>=0.16,<0.18",
 ]
 # Only needed to compile the dbt project for the Athena target (CI); never connects.
-athena = ["dbt-athena-community==1.11.1"]
+athena = ["dbt-athena-community==1.11.2"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/apple_supply_chain"]
